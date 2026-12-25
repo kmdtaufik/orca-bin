@@ -1,5 +1,5 @@
 {
-  "version": "1.4.318",
-  "x86_64-linux": "sha256-2BqPCc1KQElfy0Ph0Kb8DDO5ha7R3iZs1lbtUZ0aY8s=",
-  "aarch64-linux": "sha256-ZwZhIwTfn3/WjZF7VrI+EBm0UUBoP7gFgirTX82WU50="
+  "version": "1.4.322",
+  "x86_64-linux": "sha256-Ef4Ujr7frUE7wo/hqVnevVw2mUHGpHKldPMTdh4rYII=",
+  "aarch64-linux": "sha256-AULcAVdl1a1n6gGAcux7SM0LDkRO2BKmowzfUyd/DeY="
 }
